@@ -41,6 +41,7 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         CADisableMinimumFrameDurationOnPhone: true
         NSBluetoothAlwaysUsageDescription: 身体检测通过蓝牙直接连接你手腕上的小米手环。
+        NSPhotoLibraryAddUsageDescription: 把小米登录二维码保存到相册，方便用另一台设备扫描。
         NSCameraUsageDescription: 扫描手环上的配对二维码，用来识别你的手环。
         NSHealthShareUsageDescription: 读取健康数据，避免重复写入。
         NSHealthUpdateUsageDescription: 把手环的心率、血氧、步数、距离、热量和睡眠写入 Apple 健康。
