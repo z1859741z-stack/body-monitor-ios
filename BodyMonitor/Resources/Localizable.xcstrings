@@ -1,0 +1,6898 @@
+{
+  "sourceLanguage": "zh-Hans",
+  "strings": {
+    "%@ %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ %2$@"
+          }
+        }
+      }
+    },
+    "%@ above usual": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "比平时高 %@"
+          }
+        }
+      }
+    },
+    "%@ below usual": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "比平时低 %@"
+          }
+        }
+      }
+    },
+    "%@ can't vibrate on request.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 不支持按需振动。"
+          }
+        }
+      }
+    },
+    "%@ day: %lld min in heart-rate zones, most of it in zone %lld.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@：心率区间共 %2$lld 分钟，大部分在 %3$lld 区。"
+          }
+        }
+      }
+    },
+    "%@ day: no time in heart-rate zones.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@：没有进入心率区间。"
+          }
+        }
+      }
+    },
+    "%@ efficient": {
+      "comment": "Sleep efficiency",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "效率 %@"
+          }
+        }
+      }
+    },
+    "%@ is looking for this phone": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 正在寻找这台手机"
+          }
+        }
+      }
+    },
+    "%@ is looking for this phone. Tap to stop ringing.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 正在寻找这台手机。轻点停止响铃。"
+          }
+        }
+      }
+    },
+    "%@ is vibrating.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 正在振动。"
+          }
+        }
+      }
+    },
+    "%@ min awake": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清醒 %@ 分钟"
+          }
+        }
+      }
+    },
+    "%@ min below 90%%.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 分钟低于 90%%。"
+          }
+        }
+      }
+    },
+    "%@ ms": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 毫秒"
+          }
+        }
+      }
+    },
+    "%@ night, %@": {
+      "comment": "Sleep night title: weekday, then date",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ 夜间，%2$@"
+          }
+        }
+      }
+    },
+    "%@ of %@, %@": {
+      "comment": "Score accessibility value, e.g. 54 of 100, Fair",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ / %2$@，%3$@"
+          }
+        }
+      }
+    },
+    "%@ readings on this phone. Parsing again rebuilds sleep, minutes and scores from the stored raw files.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这台手机上有 %@ 条读数。重新解析会从保存的原始文件重建睡眠、分钟数据和评分。"
+          }
+        }
+      }
+    },
+    "%@ steps today": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今天 %@ 步"
+          }
+        }
+      }
+    },
+    "%@ · %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$lld"
+          }
+        }
+      }
+    },
+    "%@ · %lld/%lld · %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$lld/%3$lld · %4$lld"
+          }
+        }
+      }
+    },
+    "%@, %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@，%2$@"
+          }
+        }
+      }
+    },
+    "%@: %@.": {
+      "comment": "Score sentence: lead, then reasons",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@：%2$@。"
+          }
+        }
+      }
+    },
+    "%@: still learning your normal (%@ of 3 days).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@：仍在学习你的常态（%2$@/3 天）。"
+          }
+        }
+      }
+    },
+    "%@: your normal comes from %@ of %@ days.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@：你的常态来自 %2$@/%3$@ 天的数据。"
+          }
+        }
+      }
+    },
+    "%lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        }
+      }
+    },
+    "%lld active": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 活跃"
+          }
+        }
+      }
+    },
+    "%lld beats per minute and above": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每分钟 %lld 次及以上"
+          }
+        }
+      }
+    },
+    "%lld bpm": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 次/分"
+          }
+        }
+      }
+    },
+    "%lld keys found; Freeband picks the one that works": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找到 %lld 个密钥，身体检测会自动选出可用的那个"
+          }
+        }
+      }
+    },
+    "%lld min": {
+      "comment": "Duration in minutes",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 分钟"
+          }
+        }
+      }
+    },
+    "%lld of %lld files received. The rest come with the next sync.": {
+      "comment": "Partial sync",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已收到 %1$lld/%2$lld 个文件，其余会在下次同步时获取。"
+          }
+        }
+      }
+    },
+    "%lld to %lld beats per minute": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每分钟 %1$lld 到 %2$lld 次"
+          }
+        }
+      }
+    },
+    "%lld%%": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld%%"
+          }
+        }
+      }
+    },
+    "%lld%% battery": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电量 %lld%%"
+          }
+        }
+      }
+    },
+    "%lld+ bpm": {
+      "comment": "Top heart-rate zone range",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld+ 次/分"
+          }
+        }
+      }
+    },
+    "%lld–%lld bpm": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld–%2$lld 次/分"
+          }
+        }
+      }
+    },
+    "23:52 – 07:04 · 94% efficient": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "23:52 – 07:04 · 效率 94%"
+          }
+        }
+      }
+    },
+    "30 days": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 天"
+          }
+        }
+      }
+    },
+    "30 made-up days. Your own data stays as it is.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 天模拟数据，你自己的数据保持不变。"
+          }
+        }
+      }
+    },
+    "30d": {
+      "comment": "30 days, short",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30天"
+          }
+        }
+      }
+    },
+    "67 to 100 is good, 34 to 66 fair, 0 to 33 low.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "67 到 100 为良好，34 到 66 为一般，0 到 33 为偏低。"
+          }
+        }
+      }
+    },
+    "7 days": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 天"
+          }
+        }
+      }
+    },
+    "72": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "72"
+          }
+        }
+      }
+    },
+    "7d": {
+      "comment": "7 days, short",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7天"
+          }
+        }
+      }
+    },
+    "7h 12m": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7小时12分"
+          }
+        }
+      }
+    },
+    "8 hours (default)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "8 小时（默认）"
+          }
+        }
+      }
+    },
+    "80 to 100 is good, 60 to 79 fair, below 60 low.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "80 到 100 为良好，60 到 79 为一般，低于 60 为偏低。"
+          }
+        }
+      }
+    },
+    "82% · Nearby · Synced 2 min ago": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "82% · 在附近 · 2 分钟前同步"
+          }
+        }
+      }
+    },
+    "90 days": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "90 天"
+          }
+        }
+      }
+    },
+    "90d": {
+      "comment": "90 days, short",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "90天"
+          }
+        }
+      }
+    },
+    "A fair night": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一般的一夜"
+          }
+        }
+      }
+    },
+    "A good night": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不错的一夜"
+          }
+        }
+      }
+    },
+    "A rough night": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "糟糕的一夜"
+          }
+        }
+      }
+    },
+    "API key": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API 密钥"
+          }
+        }
+      }
+    },
+    "API key saved.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API 密钥已保存。"
+          }
+        }
+      }
+    },
+    "About": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关于"
+          }
+        }
+      }
+    },
+    "About this band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关于这只手环"
+          }
+        }
+      }
+    },
+    "About usual": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "与平时相当"
+          }
+        }
+      }
+    },
+    "Action sheet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "操作表"
+          }
+        }
+      }
+    },
+    "Active minutes": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "活跃分钟"
+          }
+        }
+      }
+    },
+    "Add band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加手环"
+          }
+        }
+      }
+    },
+    "Add webhook": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加 Webhook"
+          }
+        }
+      }
+    },
+    "Add your band to see how your days compare.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加手环后即可比较每天的变化。"
+          }
+        }
+      }
+    },
+    "Add your band to see your nights.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加手环后即可查看睡眠。"
+          }
+        }
+      }
+    },
+    "Add your band with the key Mi Fitness keeps on this phone.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用小米运动健康保存在这台手机上的密钥添加手环。"
+          }
+        }
+      }
+    },
+    "After every sync Freeband sends that sync's data to these addresses as JSON. Requests are signed; check them with the secret on the receiving side.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每次同步后，身体检测会把这次同步的数据以 JSON 发送到这些地址。请求带签名，可在接收端用密钥校验。"
+          }
+        }
+      }
+    },
+    "After every sync your data also goes to %@. Open your panel in a browser; your API key is in Band › Freeband settings › Web access.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每次同步后数据也会发送到 %@。"
+          }
+        }
+      }
+    },
+    "Age sets your maximum heart rate (208 − 0.7 × age); sex sets how strain weighs effort. Unknown values use averages, and the scores say so.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "年龄决定最大心率（208 − 0.7 × 年龄）；性别决定负荷如何计算强度。未知值使用平均值，评分会注明。"
+          }
+        }
+      }
+    },
+    "Alarms": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "闹钟"
+          }
+        }
+      }
+    },
+    "Alarms live on the band and vibrate without your phone.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "闹钟保存在手环上，不需要手机也会振动。"
+          }
+        }
+      }
+    },
+    "Alert": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提醒"
+          }
+        }
+      }
+    },
+    "Algorithm version %lld. Nothing here is medical advice.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "算法版本 %lld。此处内容不构成医疗建议。"
+          }
+        }
+      }
+    },
+    "All out": {
+      "comment": "Strain band word",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "极限"
+          }
+        }
+      }
+    },
+    "Allow it in Settings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在设置中允许"
+          }
+        }
+      }
+    },
+    "An estimate: only %@ of 100 weight points had data.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "估算值：100 个权重点中只有 %@ 个有数据。"
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外观"
+          }
+        }
+      }
+    },
+    "Assumed from age": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按年龄推算"
+          }
+        }
+      }
+    },
+    "Average": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均"
+          }
+        }
+      }
+    },
+    "Average %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均 %@"
+          }
+        }
+      }
+    },
+    "Avg": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均"
+          }
+        }
+      }
+    },
+    "Awake": {
+      "comment": "Sleep stage",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清醒"
+          }
+        }
+      }
+    },
+    "Awake after falling asleep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入睡后清醒"
+          }
+        }
+      }
+    },
+    "Band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环"
+          }
+        }
+      }
+    },
+    "Band 10 Pro": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Band 10 Pro"
+          }
+        }
+      }
+    },
+    "Band is vibrating": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环正在振动"
+          }
+        }
+      }
+    },
+    "Band not found. Make sure it's on your wrist, nearby and charged.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到手环。请确认手环戴在手腕上、在附近且有电。"
+          }
+        }
+      }
+    },
+    "Bands": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环"
+          }
+        }
+      }
+    },
+    "Bands carry words": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环上显示文字"
+          }
+        }
+      }
+    },
+    "Battery": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电量"
+          }
+        }
+      }
+    },
+    "Battery %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电量 %@"
+          }
+        }
+      }
+    },
+    "Birth year": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出生年份"
+          }
+        }
+      }
+    },
+    "Blood oxygen": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "血氧"
+          }
+        }
+      }
+    },
+    "Blood oxygen, %": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "血氧，%"
+          }
+        }
+      }
+    },
+    "Bluetooth LE is unavailable": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蓝牙 LE 不可用"
+          }
+        }
+      }
+    },
+    "Bluetooth access is off": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蓝牙权限已关闭"
+          }
+        }
+      }
+    },
+    "Bluetooth is off": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蓝牙已关闭"
+          }
+        }
+      }
+    },
+    "Bluetooth is off. Turn it on in Control Centre.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蓝牙已关闭，请在控制中心打开。"
+          }
+        }
+      }
+    },
+    "Bluetooth isn't ready. Try again in a moment.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蓝牙尚未就绪，请稍后再试。"
+          }
+        }
+      }
+    },
+    "Browse › On My iPhone › Mi Fitness.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浏览 › 我的 iPhone › 小米运动健康（Mi Fitness）。"
+          }
+        }
+      }
+    },
+    "By hour": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按小时"
+          }
+        }
+      }
+    },
+    "Calibrating · %lld of 3 nights": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "校准中 · 第 %lld/3 晚"
+          }
+        }
+      }
+    },
+    "Calibration": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "校准"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
+          }
+        }
+      }
+    },
+    "Cards hold rows, charts and context. Nothing sits on the canvas without one.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "卡片承载行、图表和上下文。"
+          }
+        }
+      }
+    },
+    "Charging": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "充电中"
+          }
+        }
+      }
+    },
+    "Charging · full in about %lld min": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "充电中 · 约 %lld 分钟充满"
+          }
+        }
+      }
+    },
+    "Checks": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "检查项"
+          }
+        }
+      }
+    },
+    "Choose another folder": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择其他文件夹"
+          }
+        }
+      }
+    },
+    "Choose folder": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择文件夹"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
+          }
+        }
+      }
+    },
+    "Close Mi Fitness first. Freeband connects to the band for a moment and then lets go.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先关闭小米运动健康。身体检测会短暂连接手环，然后断开。"
+          }
+        }
+      }
+    },
+    "Close Mi Fitness from the app switcher and keep %@ on your wrist, close to the phone.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在多任务界面关闭小米运动健康，并把 %@ 戴在手腕上、靠近手机。"
+          }
+        }
+      }
+    },
+    "Close Mi Fitness while live.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时模式下请关闭小米运动健康。"
+          }
+        }
+      }
+    },
+    "Close Mi Fitness, keep the band close and sync. The first sync reads the records the band keeps, up to a week.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭小米运动健康，让手环靠近手机后同步。首次同步会读取手环保存的记录，最多一周。"
+          }
+        }
+      }
+    },
+    "Compared with your 7-day average.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "与你的 7 天平均值比较。"
+          }
+        }
+      }
+    },
+    "Connect": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接"
+          }
+        }
+      }
+    },
+    "Connected": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已连接"
+          }
+        }
+      }
+    },
+    "Connected. %@ can find this phone.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已连接。%@ 可以寻找这台手机。"
+          }
+        }
+      }
+    },
+    "Connecting…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在连接…"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "继续"
+          }
+        }
+      }
+    },
+    "Contributors": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影响因素"
+          }
+        }
+      }
+    },
+    "Copy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制"
+          }
+        }
+      }
+    },
+    "Copy API key": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制 API 密钥"
+          }
+        }
+      }
+    },
+    "Couldn't connect to the band. Turn Bluetooth off and on, then try again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法连接手环。请关闭再打开蓝牙后重试。"
+          }
+        }
+      }
+    },
+    "Couldn't export: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法导出：%@"
+          }
+        }
+      }
+    },
+    "Couldn't get the file list. Records come with the next sync.": {
+      "comment": "Partial sync",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法获取文件列表，记录会在下次同步时获取。"
+          }
+        }
+      }
+    },
+    "Couldn't read manifest.sqlite: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取 manifest.sqlite：%@"
+          }
+        }
+      }
+    },
+    "Couldn't read the band.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取手环。"
+          }
+        }
+      }
+    },
+    "Couldn't understand the server's answer.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法理解服务器的响应。"
+          }
+        }
+      }
+    },
+    "Couldn't write the report: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法写入报告：%@"
+          }
+        }
+      }
+    },
+    "Daily details": {
+      "comment": "Activity file kind",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每日详情"
+          }
+        }
+      }
+    },
+    "Daily summary": {
+      "comment": "Activity file kind",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每日汇总"
+          }
+        }
+      }
+    },
+    "Data": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数据"
+          }
+        }
+      }
+    },
+    "Day": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日"
+          }
+        }
+      }
+    },
+    "Days": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "天"
+          }
+        }
+      }
+    },
+    "Deep": {
+      "comment": "Sleep stage",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深睡"
+          }
+        }
+      }
+    },
+    "Deep sleep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深睡"
+          }
+        }
+      }
+    },
+    "Delete data": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除数据"
+          }
+        }
+      }
+    },
+    "Delete data on this phone": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除这台手机上的数据"
+          }
+        }
+      }
+    },
+    "Delete webhook": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除 Webhook"
+          }
+        }
+      }
+    },
+    "Diagnostics": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "诊断"
+          }
+        }
+      }
+    },
+    "Display & Do Not Disturb": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示与勿扰"
+          }
+        }
+      }
+    },
+    "Don't reset the band or remove it from Mi Fitness. Its key would change and Freeband couldn't connect.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不要重置手环或在小米运动健康中移除它，否则密钥会改变，身体检测将无法连接。"
+          }
+        }
+      }
+    },
+    "Duration": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时长"
+          }
+        }
+      }
+    },
+    "Duration counts against your sleep need (8 hours unless you set it in Profile). Efficiency scores from 60% to 90% of the time in bed. Deep sleep aims for 18% of the night, REM for 22%.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时长按你的睡眠需求计算（默认 8 小时，可在个人资料中设置）。效率按在床时间的 60% 到 90% 计分。深睡目标为整晚的 18%，REM 为 22%。"
+          }
+        }
+      }
+    },
+    "Each input is measured in standard deviations from that normal. Your normal scores 60; each step better adds 20 and each step worse takes 20, from 0 to 100.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每项输入以偏离常态的标准差衡量。常态为 60 分，每好一档加 20，每差一档减 20，范围 0 到 100。"
+          }
+        }
+      }
+    },
+    "Each minute's heart rate becomes a share of your heart-rate reserve: (heart rate − resting) ÷ (maximum − resting). Maximum is 208 − 0.7 × age unless you set it in Profile.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每分钟的心率会换算成心率储备的占比：（心率 − 静息）÷（最大 − 静息）。最大心率默认为 208 − 0.7 × 年龄，可在个人资料中设置。"
+          }
+        }
+      }
+    },
+    "Efficiency": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "效率"
+          }
+        }
+      }
+    },
+    "End": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结束"
+          }
+        }
+      }
+    },
+    "Enter API key": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入 API 密钥"
+          }
+        }
+      }
+    },
+    "Every input was there.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有输入都齐全。"
+          }
+        }
+      }
+    },
+    "Export CSV": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出 CSV"
+          }
+        }
+      }
+    },
+    "Export JSON": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出 JSON"
+          }
+        }
+      }
+    },
+    "Fair": {
+      "comment": "Score band word",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一般"
+          }
+        }
+      }
+    },
+    "Female": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "女"
+          }
+        }
+      }
+    },
+    "Files": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文件"
+          }
+        }
+      }
+    },
+    "Find": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查找"
+          }
+        }
+      }
+    },
+    "Find Phone": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查找手机"
+          }
+        }
+      }
+    },
+    "Find band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查找手环"
+          }
+        }
+      }
+    },
+    "Finding band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在查找手环"
+          }
+        }
+      }
+    },
+    "Firmware": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "固件"
+          }
+        }
+      }
+    },
+    "First sync": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "首次同步"
+          }
+        }
+      }
+    },
+    "Form sheet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表单"
+          }
+        }
+      }
+    },
+    "Found these bands. Choose the ones to add:": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找到这些手环，选择要添加的："
+          }
+        }
+      }
+    },
+    "Found this band:": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找到这只手环："
+          }
+        }
+      }
+    },
+    "Freeband can't use Bluetooth. Allow it in Settings › Freeband.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "身体检测无法使用蓝牙。请在 设置 › 身体检测 中允许。"
+          }
+        }
+      }
+    },
+    "Freeband follows the language you choose for it in iOS Settings.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "身体检测跟随你在 iOS 设置中为它选择的语言。"
+          }
+        }
+      }
+    },
+    "Freeband is an independent project, not affiliated with Xiaomi. Xiaomi, Mi Band and Mi Fitness are trademarks of Xiaomi Inc.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "身体检测基于开源项目 Freeband（MIT），与小米无关。小米、小米手环和小米运动健康是小米公司的商标。"
+          }
+        }
+      }
+    },
+    "Freeband settings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "身体检测设置"
+          }
+        }
+      }
+    },
+    "Freeband talks to your Xiaomi band or watch directly. No account: your data stays on this phone and only leaves it if you turn that on.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "身体检测直接连接你的小米手环。无需账号：数据只保存在这台手机上，除非你主动开启导出。"
+          }
+        }
+      }
+    },
+    "Freeband v3": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "身体检测"
+          }
+        }
+      }
+    },
+    "From %@ to %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ 至 %2$@"
+          }
+        }
+      }
+    },
+    "From age": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按年龄"
+          }
+        }
+      }
+    },
+    "From the band's sleep file.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来自手环的睡眠文件。"
+          }
+        }
+      }
+    },
+    "From the band's sleep stages file.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来自手环的睡眠分期文件。"
+          }
+        }
+      }
+    },
+    "Get started": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始使用"
+          }
+        }
+      }
+    },
+    "Get your band's key": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "获取手环密钥"
+          }
+        }
+      }
+    },
+    "Good": {
+      "comment": "Score band word",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "良好"
+          }
+        }
+      }
+    },
+    "Hardest hour: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最累的一小时：%@"
+          }
+        }
+      }
+    },
+    "Hardware": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "硬件"
+          }
+        }
+      }
+    },
+    "Health monitoring": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "健康监测"
+          }
+        }
+      }
+    },
+    "Heart rate": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率"
+          }
+        }
+      }
+    },
+    "Heart rate covers %@ of your awake minutes.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率覆盖了你 %@ 的清醒时间。"
+          }
+        }
+      }
+    },
+    "Heart rate variability": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率变异性"
+          }
+        }
+      }
+    },
+    "Heart rate variability is approximate: the band reports beats to 10 ms.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率变异性为近似值：手环以 10 毫秒精度上报心跳。"
+          }
+        }
+      }
+    },
+    "Heart rate variability: %@ of %@ clean windows in the second half of the night.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率变异性：后半夜 %1$@/%2$@ 个有效窗口。"
+          }
+        }
+      }
+    },
+    "Heart rate was measured only every %@ min.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率每 %@ 分钟才测量一次。"
+          }
+        }
+      }
+    },
+    "Heart rate, bpm": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率，次/分"
+          }
+        }
+      }
+    },
+    "Heart rate, last 2 minutes": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率，最近 2 分钟"
+          }
+        }
+      }
+    },
+    "Heart rate, last readings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率，最近读数"
+          }
+        }
+      }
+    },
+    "Heart-rate coverage": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率覆盖率"
+          }
+        }
+      }
+    },
+    "Heart-rate dip": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率下降"
+          }
+        }
+      }
+    },
+    "Heart-rate zones": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率区间"
+          }
+        }
+      }
+    },
+    "Height": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "身高"
+          }
+        }
+      }
+    },
+    "Hello wrist, it's your phone.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你好手腕，我是你的手机。"
+          }
+        }
+      }
+    },
+    "High": {
+      "comment": "Strain band word",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高"
+          }
+        }
+      }
+    },
+    "High confidence": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高可信度"
+          }
+        }
+      }
+    },
+    "Higher than usual": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高于平时"
+          }
+        }
+      }
+    },
+    "Hour": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小时"
+          }
+        }
+      }
+    },
+    "How %@ works": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 如何计算"
+          }
+        }
+      }
+    },
+    "How it's calculated": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "计算方式"
+          }
+        }
+      }
+    },
+    "Hypnogram": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠图"
+          }
+        }
+      }
+    },
+    "ID": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID"
+          }
+        }
+      }
+    },
+    "ID %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID %@"
+          }
+        }
+      }
+    },
+    "Idle": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "空闲"
+          }
+        }
+      }
+    },
+    "If the Mi Fitness folder isn't there, open Mi Fitness once and let the band sync.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果没有小米运动健康文件夹，请先打开小米运动健康并让手环同步一次。"
+          }
+        }
+      }
+    },
+    "If you renewed the key on the web panel, or your account is open on another phone, paste the key here.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果你在其他地方更新了密钥，请把密钥粘贴到这里。"
+          }
+        }
+      }
+    },
+    "In progress": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "进行中"
+          }
+        }
+      }
+    },
+    "Integrations": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "集成"
+          }
+        }
+      }
+    },
+    "Invite code": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "邀请码"
+          }
+        }
+      }
+    },
+    "Invite code %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "邀请码 %@"
+          }
+        }
+      }
+    },
+    "Join": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加入"
+          }
+        }
+      }
+    },
+    "Join web access": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加入网页访问"
+          }
+        }
+      }
+    },
+    "Keep Mi Fitness. Freeband reads the band's key from it, and the band still needs it for updates now and then.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留小米运动健康。身体检测从中读取手环密钥，手环偶尔也需要它来更新。"
+          }
+        }
+      }
+    },
+    "Key": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "密钥"
+          }
+        }
+      }
+    },
+    "Key %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "密钥 %@"
+          }
+        }
+      }
+    },
+    "Language": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "语言"
+          }
+        }
+      }
+    },
+    "Last delivery": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次投递"
+          }
+        }
+      }
+    },
+    "Last reading %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次读数 %@"
+          }
+        }
+      }
+    },
+    "Last session": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次会话"
+          }
+        }
+      }
+    },
+    "Last sync": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次同步"
+          }
+        }
+      }
+    },
+    "Learning your normal": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在学习你的常态"
+          }
+        }
+      }
+    },
+    "Light": {
+      "comment": "Sleep stage / Strain band word",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浅睡"
+          }
+        }
+      }
+    },
+    "Light is under 10, moderate 10 to 14, high 14 to 18, all out 18 and up.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低于 10 为轻度，10 到 14 中等，14 到 18 高，18 及以上为极限。"
+          }
+        }
+      }
+    },
+    "Live": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时"
+          }
+        }
+      }
+    },
+    "Live HR": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时心率"
+          }
+        }
+      }
+    },
+    "Live heart rate": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时心率"
+          }
+        }
+      }
+    },
+    "Live heart rate %lld bpm": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时心率 %lld 次/分"
+          }
+        }
+      }
+    },
+    "Live sheet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时面板"
+          }
+        }
+      }
+    },
+    "Live · %@ left": {
+      "comment": "Live HR status with time left",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实时 · 剩余 %@"
+          }
+        }
+      }
+    },
+    "Load": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "负荷"
+          }
+        }
+      }
+    },
+    "Load by hour": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每小时负荷"
+          }
+        }
+      }
+    },
+    "Load per hour; taller bars mean harder effort.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每小时负荷，柱子越高强度越大。"
+          }
+        }
+      }
+    },
+    "Log": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日志"
+          }
+        }
+      }
+    },
+    "Low": {
+      "comment": "Score band word",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低"
+          }
+        }
+      }
+    },
+    "Low confidence": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低可信度"
+          }
+        }
+      }
+    },
+    "Lower than usual": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低于平时"
+          }
+        }
+      }
+    },
+    "Lowest heart rate": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最低心率"
+          }
+        }
+      }
+    },
+    "Makes the band vibrate. Tap the band to stop it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "让手环振动，轻点手环即可停止。"
+          }
+        }
+      }
+    },
+    "Male": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "男"
+          }
+        }
+      }
+    },
+    "Manual reading": {
+      "comment": "Activity file kind",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手动测量"
+          }
+        }
+      }
+    },
+    "Max": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最高"
+          }
+        }
+      }
+    },
+    "Maximum heart rate": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大心率"
+          }
+        }
+      }
+    },
+    "Medium confidence": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中等可信度"
+          }
+        }
+      }
+    },
+    "Merge duplicates": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合并重复项"
+          }
+        }
+      }
+    },
+    "Message": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "消息"
+          }
+        }
+      }
+    },
+    "Mi Fitness can list one band more than once. Merging keeps one band per device and moves its records, files and keys.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小米运动健康可能会把同一只手环列出多次。合并后每台设备只保留一只手环，并转移其记录、文件和密钥。"
+          }
+        }
+      }
+    },
+    "Min": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最低"
+          }
+        }
+      }
+    },
+    "Minutes under 30% of the reserve add nothing. The rest add load that grows faster at higher effort; the weighting follows your sex when you set it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低于储备 30% 的分钟不计入，其余分钟强度越高负荷增长越快；设置性别后按性别加权。"
+          }
+        }
+      }
+    },
+    "Missing inputs drop out of the mean. Without duration there is no score; with less than 60 of the 100 points, the score is an estimate.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缺失的输入不参与平均。没有时长就没有评分；不足 100 点中的 60 点时评分为估算值。"
+          }
+        }
+      }
+    },
+    "Missing: %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缺少：%@。"
+          }
+        }
+      }
+    },
+    "Model": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "型号"
+          }
+        }
+      }
+    },
+    "Moderate": {
+      "comment": "Strain band word",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中等"
+          }
+        }
+      }
+    },
+    "Monday night, 13 October": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 月 13 日 周一晚上"
+          }
+        }
+      }
+    },
+    "Naps": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小睡"
+          }
+        }
+      }
+    },
+    "Needs RR data": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要 RR 数据"
+          }
+        }
+      }
+    },
+    "New API key created. The old one no longer works.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已生成新的 API 密钥，旧密钥已失效。"
+          }
+        }
+      }
+    },
+    "New address": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新地址"
+          }
+        }
+      }
+    },
+    "Next day": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "后一天"
+          }
+        }
+      }
+    },
+    "Next night": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "后一晚"
+          }
+        }
+      }
+    },
+    "No VirtualDevice_registerList/manifest.sqlite in the chosen folder.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所选文件夹中没有 VirtualDevice_registerList/manifest.sqlite。"
+          }
+        }
+      }
+    },
+    "No band yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没有手环"
+          }
+        }
+      }
+    },
+    "No data": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无数据"
+          }
+        }
+      }
+    },
+    "No data for these days.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这些天没有数据。"
+          }
+        }
+      }
+    },
+    "No data for this day.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这天没有数据。"
+          }
+        }
+      }
+    },
+    "No data.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无数据。"
+          }
+        }
+      }
+    },
+    "No encryptKey found. Details: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到 encryptKey。详情：%@"
+          }
+        }
+      }
+    },
+    "No files yet. After a sync the band's records are listed here.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没有文件。同步后手环的记录会显示在这里。"
+          }
+        }
+      }
+    },
+    "No heart rate for this day yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这天还没有心率数据。"
+          }
+        }
+      }
+    },
+    "No heart rate.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无心率。"
+          }
+        }
+      }
+    },
+    "No heart-rate zones for this day.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这天没有心率区间数据。"
+          }
+        }
+      }
+    },
+    "No load": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无负荷"
+          }
+        }
+      }
+    },
+    "No minutes below 90%.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有低于 90% 的分钟。"
+          }
+        }
+      }
+    },
+    "No night was recorded for this day.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这天没有记录到夜间睡眠。"
+          }
+        }
+      }
+    },
+    "No nights yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没有睡眠记录"
+          }
+        }
+      }
+    },
+    "No report yet. After a sync, every file and its sanity checks show up here.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无报告。同步后每个文件及其校验结果会显示在这里。"
+          }
+        }
+      }
+    },
+    "No score": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无评分"
+          }
+        }
+      }
+    },
+    "No session yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没有会话。"
+          }
+        }
+      }
+    },
+    "No sleep was recorded.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有记录到睡眠。"
+          }
+        }
+      }
+    },
+    "No stages for this night.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这晚没有睡眠分期。"
+          }
+        }
+      }
+    },
+    "None": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无"
+          }
+        }
+      }
+    },
+    "Not counted": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不计入"
+          }
+        }
+      }
+    },
+    "Not measured": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未测量"
+          }
+        }
+      }
+    },
+    "Not nearby": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不在附近"
+          }
+        }
+      }
+    },
+    "Not set": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未设置"
+          }
+        }
+      }
+    },
+    "Not synced yet": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未同步"
+          }
+        }
+      }
+    },
+    "Not worn": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未佩戴"
+          }
+        }
+      }
+    },
+    "Notify": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通知"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关"
+          }
+        }
+      }
+    },
+    "On": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开"
+          }
+        }
+      }
+    },
+    "On · %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开 · %@"
+          }
+        }
+      }
+    },
+    "Open API docs": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 API 文档"
+          }
+        }
+      }
+    },
+    "Open night": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开这一晚"
+          }
+        }
+      }
+    },
+    "Open web panel": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开网页面板"
+          }
+        }
+      }
+    },
+    "Opens the Band tab": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开手环页"
+          }
+        }
+      }
+    },
+    "Outcome": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结果"
+          }
+        }
+      }
+    },
+    "Parse all files again": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新解析所有文件"
+          }
+        }
+      }
+    },
+    "Parsing again rebuilds sleep, minute data and scores from the stored raw files.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新解析会从保存的原始文件重建睡眠、分钟数据和评分。"
+          }
+        }
+      }
+    },
+    "Peak heart rate": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最高心率"
+          }
+        }
+      }
+    },
+    "Previous day": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前一天"
+          }
+        }
+      }
+    },
+    "Previous night": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前一晚"
+          }
+        }
+      }
+    },
+    "Previous-day strain": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前一天负荷"
+          }
+        }
+      }
+    },
+    "Privacy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "隐私"
+          }
+        }
+      }
+    },
+    "Profile": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "个人资料"
+          }
+        }
+      }
+    },
+    "REM": {
+      "comment": "Sleep stage",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "REM"
+          }
+        }
+      }
+    },
+    "REM sleep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "REM 睡眠"
+          }
+        }
+      }
+    },
+    "Range": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "范围"
+          }
+        }
+      }
+    },
+    "Raw files can be shared to check the file formats. They contain your health data.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可以分享原始文件用于检查文件格式，其中包含你的健康数据。"
+          }
+        }
+      }
+    },
+    "Read key": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "读取密钥"
+          }
+        }
+      }
+    },
+    "Read the key again": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新读取密钥"
+          }
+        }
+      }
+    },
+    "Readings, the band's raw files, sleep and scores are deleted. Bands and their keys stay. Data on the server isn't affected.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "读数、手环原始文件、睡眠和评分将被删除，手环及其密钥保留。"
+          }
+        }
+      }
+    },
+    "Reading…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在读取…"
+          }
+        }
+      }
+    },
+    "Reads today's data and the band's records.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "读取今天的数据和手环记录。"
+          }
+        }
+      }
+    },
+    "Ready": {
+      "comment": "Day verdict",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "就绪"
+          }
+        }
+      }
+    },
+    "Recovery": {
+      "comment": "Score name",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复"
+          }
+        }
+      }
+    },
+    "Recovery appears once the band knows your normal: it needs three nights of resting heart rate.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环了解你的常态后才会显示恢复评分：需要三晚的静息心率。"
+          }
+        }
+      }
+    },
+    "Recovery compares each morning with your normal. Wear the band tonight; it needs three nights to learn it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复评分把每天早上与你的常态比较。今晚戴着手环睡觉，需要三晚来学习。"
+          }
+        }
+      }
+    },
+    "Recovery compares this morning with your own normal: the median of your previous 14 valid days.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复评分把今天早上与你自己的常态比较：之前 14 个有效日的中位数。"
+          }
+        }
+      }
+    },
+    "Regularity": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "规律性"
+          }
+        }
+      }
+    },
+    "Remove band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除手环"
+          }
+        }
+      }
+    },
+    "Removing only deletes the band from Freeband. Its pairing in Mi Fitness stays.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除只会从身体检测中删除手环，小米运动健康中的配对保持不变。"
+          }
+        }
+      }
+    },
+    "Renew API key": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新 API 密钥"
+          }
+        }
+      }
+    },
+    "Report": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "报告"
+          }
+        }
+      }
+    },
+    "Rest": {
+      "comment": "Day verdict",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "休息"
+          }
+        }
+      }
+    },
+    "Restfulness": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安稳度"
+          }
+        }
+      }
+    },
+    "Restfulness loses 4 points per waking and 1 per minute awake after falling asleep. Regularity compares the middle of your sleep with the last 7 nights. The heart-rate dip compares sleeping heart rate with your evening.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每醒来一次安稳度扣 4 分，入睡后每清醒 1 分钟扣 1 分。规律性把睡眠中点与最近 7 晚比较。心率下降把睡眠心率与傍晚心率比较。"
+          }
+        }
+      }
+    },
+    "Resting HR": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "静息心率"
+          }
+        }
+      }
+    },
+    "Resting heart rate": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "静息心率"
+          }
+        }
+      }
+    },
+    "Resting heart rate comes from still daytime minutes.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "静息心率来自白天静止的分钟。"
+          }
+        }
+      }
+    },
+    "Resting heart rate comes from the band's daily summary.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "静息心率来自手环的每日汇总。"
+          }
+        }
+      }
+    },
+    "Resting heart rate is assumed (60 bpm).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "静息心率为假定值（60 次/分）。"
+          }
+        }
+      }
+    },
+    "Resting heart rate is the lowest 5-minute average while asleep; failing that, the band's own value; failing that, still daytime minutes.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "静息心率取睡眠中最低的 5 分钟平均值；没有则用手环自己的值；再没有则用白天静止的分钟。"
+          }
+        }
+      }
+    },
+    "Run": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存"
+          }
+        }
+      }
+    },
+    "Searching…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在搜索…"
+          }
+        }
+      }
+    },
+    "Secret": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "密钥"
+          }
+        }
+      }
+    },
+    "Selected": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已选择"
+          }
+        }
+      }
+    },
+    "Send a notification": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送通知"
+          }
+        }
+      }
+    },
+    "Send a notification to the band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "向手环发送通知"
+          }
+        }
+      }
+    },
+    "Send a test": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送测试"
+          }
+        }
+      }
+    },
+    "Send now": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即发送"
+          }
+        }
+      }
+    },
+    "Send to band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发送到手环"
+          }
+        }
+      }
+    },
+    "Sending the notification to your band.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在向手环发送通知。"
+          }
+        }
+      }
+    },
+    "Sent %lld records to the server.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已向服务器发送 %lld 条记录。"
+          }
+        }
+      }
+    },
+    "Sent to the band.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已发送到手环。"
+          }
+        }
+      }
+    },
+    "Server": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务器"
+          }
+        }
+      }
+    },
+    "Set a maximum heart rate only if you measured it. Sleep need is what a full sleep score asks for.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只有实测过才设置最大心率。睡眠需求是睡眠评分满分所需的时长。"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置"
+          }
+        }
+      }
+    },
+    "Sex": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "性别"
+          }
+        }
+      }
+    },
+    "Share log": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享日志"
+          }
+        }
+      }
+    },
+    "Share raw files (%lld)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享原始文件（%lld）"
+          }
+        }
+      }
+    },
+    "Share report as JSON": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以 JSON 分享报告"
+          }
+        }
+      }
+    },
+    "Shortcuts & Siri": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷指令与 Siri"
+          }
+        }
+      }
+    },
+    "Shortcuts open Freeband for a moment: the band only talks to the app while it runs.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷指令会短暂打开身体检测：只有 App 运行时手环才会与它通信。"
+          }
+        }
+      }
+    },
+    "Show the first-run steps again": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新显示首次使用引导"
+          }
+        }
+      }
+    },
+    "Shown": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已显示"
+          }
+        }
+      }
+    },
+    "Shows a notification from Freeband on the band.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在手环上显示一条来自身体检测的通知。"
+          }
+        }
+      }
+    },
+    "Skip for now": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂时跳过"
+          }
+        }
+      }
+    },
+    "Sleep": {
+      "comment": "Activity file kind / Score name",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠"
+          }
+        }
+      }
+    },
+    "Sleep need": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠需求"
+          }
+        }
+      }
+    },
+    "Sleep score": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠评分"
+          }
+        }
+      }
+    },
+    "Sleep stages": {
+      "comment": "Activity file kind",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠分期"
+          }
+        }
+      }
+    },
+    "Slept %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡了 %@"
+          }
+        }
+      }
+    },
+    "Smart wake wakes you in light sleep, up to 30 minutes early.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "智能唤醒会在浅睡时叫醒你，最多提前 30 分钟。"
+          }
+        }
+      }
+    },
+    "Stage": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阶段"
+          }
+        }
+      }
+    },
+    "Stages": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分期"
+          }
+        }
+      }
+    },
+    "Start": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开始"
+          }
+        }
+      }
+    },
+    "Start again": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新开始"
+          }
+        }
+      }
+    },
+    "State": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "状态"
+          }
+        }
+      }
+    },
+    "Stay connected": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持连接"
+          }
+        }
+      }
+    },
+    "Steady": {
+      "comment": "Day verdict",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平稳"
+          }
+        }
+      }
+    },
+    "Step %lld of %lld": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %1$lld/%2$lld 步"
+          }
+        }
+      }
+    },
+    "Steps": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "步数"
+          }
+        }
+      }
+    },
+    "Steps %@ · Calories %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "步数 %1$@ · 热量 %2$@"
+          }
+        }
+      }
+    },
+    "Still learning your normal (%@ of 3 days).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仍在学习你的常态（%@/3 天）。"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        }
+      }
+    },
+    "Stop ringing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止响铃"
+          }
+        }
+      }
+    },
+    "Stops after 2 minutes.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 分钟后停止。"
+          }
+        }
+      }
+    },
+    "Strain": {
+      "comment": "Score name",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "负荷"
+          }
+        }
+      }
+    },
+    "Strain counts how hard your heart worked while you were awake, from 0 to 21.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "负荷衡量你清醒时心脏的工作强度，范围 0 到 21。"
+          }
+        }
+      }
+    },
+    "Strain is 21 × ln(1 + load ÷ 25) ÷ ln 25, at most 21: a load of 100 is about 10.5, 200 about 14.3.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "负荷 = 21 × ln(1 + 负荷量 ÷ 25) ÷ ln 25，最高 21：负荷量 100 约为 10.5，200 约为 14.3。"
+          }
+        }
+      }
+    },
+    "Stress": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "压力"
+          }
+        }
+      }
+    },
+    "Switch band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切换手环"
+          }
+        }
+      }
+    },
+    "Sync": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步"
+          }
+        }
+      }
+    },
+    "Sync band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步手环"
+          }
+        }
+      }
+    },
+    "Sync progress": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步进度"
+          }
+        }
+      }
+    },
+    "Synced": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已同步"
+          }
+        }
+      }
+    },
+    "Synced %@": {
+      "comment": "Last sync, date",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 同步"
+          }
+        }
+      }
+    },
+    "Synced %lld h ago": {
+      "comment": "Last sync, hours",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 小时前同步"
+          }
+        }
+      }
+    },
+    "Synced %lld min ago": {
+      "comment": "Last sync, minutes",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 分钟前同步"
+          }
+        }
+      }
+    },
+    "Synced just now": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刚刚同步"
+          }
+        }
+      }
+    },
+    "Syncing %lld of %lld": {
+      "comment": "Files synced so far",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在同步 %1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "Syncing.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在同步。"
+          }
+        }
+      }
+    },
+    "Tap Choose folder.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轻点“选择文件夹”。"
+          }
+        }
+      }
+    },
+    "Tap Open.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轻点“打开”。"
+          }
+        }
+      }
+    },
+    "Tesla language: one focal object, two weights, blue only to commit.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一个焦点，两种字重，蓝色只用于确认。"
+          }
+        }
+      }
+    },
+    "The address must start with https:// and include a domain.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "地址必须以 https:// 开头并包含域名。"
+          }
+        }
+      }
+    },
+    "The band answered.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环已响应。"
+          }
+        }
+      }
+    },
+    "The band didn't answer. Close Mi Fitness and try again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环没有响应。请关闭小米运动健康后重试。"
+          }
+        }
+      }
+    },
+    "The band didn't open its data channel. Try again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环没有打开数据通道，请重试。"
+          }
+        }
+      }
+    },
+    "The band didn't record sleep stages for this night.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环这晚没有记录睡眠分期。"
+          }
+        }
+      }
+    },
+    "The band only talks to an app that knows its key. Mi Fitness keeps it in its folder on this phone; Freeband reads it from there and stores it only in this phone's keychain.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环只和知道其密钥的 App 通信。小米运动健康把密钥保存在这台手机上的文件夹里；身体检测从那里读取，并只保存在这台手机的钥匙串中。"
+          }
+        }
+      }
+    },
+    "The band recorded no beat-to-beat (RR) intervals, so heart rate variability is left out.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环没有记录逐拍（RR）间期，因此不计算心率变异性。"
+          }
+        }
+      }
+    },
+    "The band refused the connection. Close Mi Fitness and try again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环拒绝了连接。请关闭小米运动健康后重试。"
+          }
+        }
+      }
+    },
+    "The band vibrates until you stop it or tap it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环会一直振动，直到你停止或轻点手环。"
+          }
+        }
+      }
+    },
+    "The band's files": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环文件"
+          }
+        }
+      }
+    },
+    "The connection dropped. Bring the band closer and try again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接已断开。请让手环靠近后重试。"
+          }
+        }
+      }
+    },
+    "The invite code isn't valid. Ask the server's owner for a code.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "邀请码无效。"
+          }
+        }
+      }
+    },
+    "The key doesn't match this band. Sync the band in Mi Fitness, then read the key again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "密钥与这只手环不匹配。请在小米运动健康中同步手环，然后重新读取密钥。"
+          }
+        }
+      }
+    },
+    "The line fills in as readings arrive.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "读数到达后曲线会逐渐填满。"
+          }
+        }
+      }
+    },
+    "The night": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这一晚"
+          }
+        }
+      }
+    },
+    "The other bands connect on their first sync.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "其他手环会在首次同步时连接。"
+          }
+        }
+      }
+    },
+    "The server answered %lld: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务器返回 %1$lld：%2$@"
+          }
+        }
+      }
+    },
+    "The server didn't recognise the API key. If you renewed it on the web panel, paste the new key in Web access › Enter API key.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务器不认识这个 API 密钥。"
+          }
+        }
+      }
+    },
+    "The server didn't recognise this key. Make sure you copied the latest key from the web panel.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务器不认识这个密钥。"
+          }
+        }
+      }
+    },
+    "The server is busy. Try again in a moment.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务器繁忙，请稍后重试。"
+          }
+        }
+      }
+    },
+    "The server works by invitation. Ask the person who runs it for a code.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务器需要邀请码。"
+          }
+        }
+      }
+    },
+    "The sleep score is a weighted mean of what the band measured: duration 35, efficiency 15, deep sleep 10, REM 10, restfulness 10, regularity 10 and heart-rate dip 10.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠评分是手环测量值的加权平均：时长 35、效率 15、深睡 10、REM 10、安稳度 10、规律性 10、心率下降 10。"
+          }
+        }
+      }
+    },
+    "There's no band in Freeband yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "身体检测里还没有手环。"
+          }
+        }
+      }
+    },
+    "This band doesn't offer the Bluetooth channel Freeband uses.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这只手环不提供身体检测使用的蓝牙通道。"
+          }
+        }
+      }
+    },
+    "This band's records, raw files, scores and key are deleted from this phone.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这只手环的记录、原始文件、评分和密钥将从这台手机删除。"
+          }
+        }
+      }
+    },
+    "This day": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这一天"
+          }
+        }
+      }
+    },
+    "This device doesn't support Bluetooth LE.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这台设备不支持蓝牙 LE。"
+          }
+        }
+      }
+    },
+    "This isn't Freeband's default server. Your health data will go there; join only if the invite came from someone you trust.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这不是默认服务器，你的健康数据会发送到那里。"
+          }
+        }
+      }
+    },
+    "Time": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时间"
+          }
+        }
+      }
+    },
+    "Title": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标题"
+          }
+        }
+      }
+    },
+    "Today": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今天"
+          }
+        }
+      }
+    },
+    "Treat the API key like a password. If it leaked, renew it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请像密码一样保管 API 密钥。如有泄露请更新。"
+          }
+        }
+      }
+    },
+    "Trends": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "趋势"
+          }
+        }
+      }
+    },
+    "Try again": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重试"
+          }
+        }
+      }
+    },
+    "Turn off and delete server data": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭并删除服务器数据"
+          }
+        }
+      }
+    },
+    "Turn off web access": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭网页访问"
+          }
+        }
+      }
+    },
+    "Turn off web access?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭网页访问？"
+          }
+        }
+      }
+    },
+    "Turn on web access": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开网页访问"
+          }
+        }
+      }
+    },
+    "Unknown %lld/%lld/%lld": {
+      "comment": "Activity file kind",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未知 %1$lld/%2$lld/%3$lld"
+          }
+        }
+      }
+    },
+    "Up to 5 addresses, https:// only. The signature format is in the API docs (Web access › Open API docs).": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最多 5 个地址，仅限 https://。"
+          }
+        }
+      }
+    },
+    "Usual": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平时"
+          }
+        }
+      }
+    },
+    "Usual %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平时 %@"
+          }
+        }
+      }
+    },
+    "Usual %@ min": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平时 %@ 分钟"
+          }
+        }
+      }
+    },
+    "Verifying…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在验证…"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "版本"
+          }
+        }
+      }
+    },
+    "Waiting for %@…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在等待 %@…"
+          }
+        }
+      }
+    },
+    "Wakes you in light sleep.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在浅睡时叫醒你。"
+          }
+        }
+      }
+    },
+    "Wakings": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "醒来次数"
+          }
+        }
+      }
+    },
+    "Wear the band to sleep and sync in the morning. The band stages the night itself.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "戴着手环睡觉，早上同步。手环会自己完成睡眠分期。"
+          }
+        }
+      }
+    },
+    "Web access": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网页访问"
+          }
+        }
+      }
+    },
+    "Web access is already on (%@). To switch servers, turn it off first in Band › Freeband settings › Web access.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网页访问已开启（%@）。"
+          }
+        }
+      }
+    },
+    "Web access is off and your data on the server is deleted.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网页访问已关闭，服务器上的数据已删除。"
+          }
+        }
+      }
+    },
+    "Web access is on.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "网页访问已开启。"
+          }
+        }
+      }
+    },
+    "Webhooks": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Webhook"
+          }
+        }
+      }
+    },
+    "Week": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "周"
+          }
+        }
+      }
+    },
+    "Weight": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "体重"
+          }
+        }
+      }
+    },
+    "When heart rate covers less than half of your awake minutes, short gaps are filled, minutes with 100 or more steps count as light effort, and confidence is low.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率覆盖不到清醒时间的一半时，会填补短暂空缺，步数达 100 及以上的分钟按轻度活动计，可信度为低。"
+          }
+        }
+      }
+    },
+    "When you join, Freeband also sends your data to this server. You can see your panel in a browser and reach your data through the API. Turn it off any time to delete your data there.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加入后，身体检测也会把数据发送到这台服务器。"
+          }
+        }
+      }
+    },
+    "With beat-to-beat (RR) data the weights are heart rate variability 40, resting heart rate 25, sleep score 25 and yesterday's strain 10. Without it: resting heart rate 45, sleep 40 and strain 15, and confidence is at most medium.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有逐拍（RR）数据时，权重为心率变异性 40、静息心率 25、睡眠评分 25、昨日负荷 10；没有时为静息心率 45、睡眠 40、负荷 15，可信度最高为中等。"
+          }
+        }
+      }
+    },
+    "With fewer than 3 days of history there is no score yet. 3 to 6 days give low confidence, 7 or more normal.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "历史少于 3 天时还没有评分。3 到 6 天为低可信度，7 天及以上为正常。"
+          }
+        }
+      }
+    },
+    "With web access on, Freeband also sends your data to the server below after every sync. You can open your panel in a browser, reach your data through the API and set up server-side webhooks. Turning it off deletes everything on the server.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启网页访问后，每次同步后数据也会发送到下面的服务器。"
+          }
+        }
+      }
+    },
+    "Working…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "处理中…"
+          }
+        }
+      }
+    },
+    "Workout": {
+      "comment": "Activity file kind",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运动"
+          }
+        }
+      }
+    },
+    "Workout GPS": {
+      "comment": "Activity file kind",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运动轨迹"
+          }
+        }
+      }
+    },
+    "Workout summary": {
+      "comment": "Activity file kind",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运动汇总"
+          }
+        }
+      }
+    },
+    "You joined": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你已加入"
+          }
+        }
+      }
+    },
+    "Your account, data and webhooks on the server are deleted for good. Data on this phone stays.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务器上的账号、数据和 Webhook 将被永久删除，这台手机上的数据保留。"
+          }
+        }
+      }
+    },
+    "Your age is unknown, so maximum heart rate is assumed. Add your birth year in Profile.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "年龄未知，最大心率为假定值。请在个人资料中填写出生年份。"
+          }
+        }
+      }
+    },
+    "Your band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的手环"
+          }
+        }
+      }
+    },
+    "Your band, only yours.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的手环，只属于你。"
+          }
+        }
+      }
+    },
+    "Your normal comes from %@ of %@ days.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的常态来自 %1$@/%2$@ 天的数据。"
+          }
+        }
+      }
+    },
+    "Zone %lld": {
+      "comment": "Heart-rate zone name",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 区"
+          }
+        }
+      }
+    },
+    "appearance.dark": {
+      "comment": "Appearance option",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深色"
+          }
+        }
+      }
+    },
+    "appearance.light": {
+      "comment": "Appearance option",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浅色"
+          }
+        }
+      }
+    },
+    "appearance.system": {
+      "comment": "Appearance option",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跟随系统"
+          }
+        }
+      }
+    },
+    "avg": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均"
+          }
+        }
+      }
+    },
+    "avg %@ · min %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均 %1$@ · 最低 %2$@"
+          }
+        }
+      }
+    },
+    "avg · %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均 · %@"
+          }
+        }
+      }
+    },
+    "bpm": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "次/分"
+          }
+        }
+      }
+    },
+    "bpm · Live · 1:34 left": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "次/分 · 实时 · 剩余 1:34"
+          }
+        }
+      }
+    },
+    "down %@": {
+      "comment": "Metric delta, e.g. down 2",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下降 %@"
+          }
+        }
+      }
+    },
+    "everything is close to your normal": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一切接近你的常态"
+          }
+        }
+      }
+    },
+    "heart rate variability is down": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率变异性下降"
+          }
+        }
+      }
+    },
+    "heart rate variability is up": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率变异性上升"
+          }
+        }
+      }
+    },
+    "hours": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小时"
+          }
+        }
+      }
+    },
+    "https://": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "https://"
+          }
+        }
+      }
+    },
+    "it kept your usual schedule": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作息和平时一致"
+          }
+        }
+      }
+    },
+    "it started off your usual schedule": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "比平时的作息提前或推迟"
+          }
+        }
+      }
+    },
+    "it was long enough": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时长足够"
+          }
+        }
+      }
+    },
+    "it was restful": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡得安稳"
+          }
+        }
+      }
+    },
+    "it was short": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "时长偏短"
+          }
+        }
+      }
+    },
+    "min": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分钟"
+          }
+        }
+      }
+    },
+    "min %@ · avg %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最低 %1$@ · 平均 %2$@"
+          }
+        }
+      }
+    },
+    "no change": {
+      "comment": "Metric delta",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无变化"
+          }
+        }
+      }
+    },
+    "of awake minutes": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "的清醒时间"
+          }
+        }
+      }
+    },
+    "on your 7-day average": {
+      "comment": "Metric delta baseline",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相比你的 7 天平均"
+          }
+        }
+      }
+    },
+    "resting heart rate is lower": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "静息心率较低"
+          }
+        }
+      }
+    },
+    "resting heart rate is up": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "静息心率升高"
+          }
+        }
+      }
+    },
+    "sleep scored above usual": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠评分高于平时"
+          }
+        }
+      }
+    },
+    "sleep scored below usual": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠评分低于平时"
+          }
+        }
+      }
+    },
+    "the band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环"
+          }
+        }
+      }
+    },
+    "there was little REM sleep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "REM 睡眠偏少"
+          }
+        }
+      }
+    },
+    "there was little deep sleep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深睡偏少"
+          }
+        }
+      }
+    },
+    "there was plenty of REM sleep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "REM 睡眠充足"
+          }
+        }
+      }
+    },
+    "there was plenty of deep sleep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深睡充足"
+          }
+        }
+      }
+    },
+    "up %@": {
+      "comment": "Metric delta, e.g. up 8%",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上升 %@"
+          }
+        }
+      }
+    },
+    "week of %@": {
+      "comment": "Selected weekly mean",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 当周"
+          }
+        }
+      }
+    },
+    "weekly avg": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "周平均"
+          }
+        }
+      }
+    },
+    "yesterday was easier than usual": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "昨天比平时轻松"
+          }
+        }
+      }
+    },
+    "yesterday was harder than usual": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "昨天比平时辛苦"
+          }
+        }
+      }
+    },
+    "you lay awake a while": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你清醒地躺了一阵"
+          }
+        }
+      }
+    },
+    "you slept most of the time in bed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你在床上的大部分时间都在睡觉"
+          }
+        }
+      }
+    },
+    "you woke often": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你频繁醒来"
+          }
+        }
+      }
+    },
+    "your heart rate barely dipped": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的心率几乎没有下降"
+          }
+        }
+      }
+    },
+    "your heart rate dipped well": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的心率下降良好"
+          }
+        }
+      }
+    },
+    "±%@ min": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "±%@ 分钟"
+          }
+        }
+      }
+    },
+    "–": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "–"
+          }
+        }
+      }
+    },
+    "“Find my band with Freeband”": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“用身体检测查找我的手环”"
+          }
+        }
+      }
+    },
+    "“Send a message to my band with Freeband”": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“用身体检测给我的手环发消息”"
+          }
+        }
+      }
+    },
+    "“Sync my band with Freeband”": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“用身体检测同步我的手环”"
+          }
+        }
+      }
+    },
+    "≈ %@ ms": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈ %@ 毫秒"
+          }
+        }
+      }
+    },
+    "Try with demo data": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用演示数据"
+          }
+        }
+      }
+    },
+    "No band at hand? See every screen with 30 days of made-up data. Your real data isn't touched.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手边没有手环？用 30 天模拟数据浏览所有页面，你的真实数据不受影响。"
+          }
+        }
+      }
+    },
+    "Demo data": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "演示数据"
+          }
+        }
+      }
+    },
+    "Demo data. Nothing here comes from a band.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "演示数据，这里的内容不来自手环。"
+          }
+        }
+      }
+    },
+    "Exit demo": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出演示"
+          }
+        }
+      }
+    },
+    "Not available with demo data.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "演示数据下不可用。"
+          }
+        }
+      }
+    },
+    "Reading from the band…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在从手环读取…"
+          }
+        }
+      }
+    },
+    "Couldn't read the settings. Close Mi Fitness, keep the band close and try again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取设置。请关闭小米运动健康，让手环靠近后重试。"
+          }
+        }
+      }
+    },
+    "Smart": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "智能"
+          }
+        }
+      }
+    },
+    "Heart rate during sleep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠时心率"
+          }
+        }
+      }
+    },
+    "Every minute gives Strain and resting heart rate the most to work with, and uses the most battery.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每分钟测量能为负荷和静息心率提供最多数据，也最耗电。"
+          }
+        }
+      }
+    },
+    "During sleep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠时"
+          }
+        }
+      }
+    },
+    "All day": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全天"
+          }
+        }
+      }
+    },
+    "Stress, all day": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全天压力监测"
+          }
+        }
+      }
+    },
+    "Worth noticing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "值得留意"
+          }
+        }
+      }
+    },
+    "Resting heart rate is high": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "静息心率偏高"
+          }
+        }
+      }
+    },
+    "Lowest resting heart rate in two weeks": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "两周内最低的静息心率"
+          }
+        }
+      }
+    },
+    "HRV is low": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率变异性偏低"
+          }
+        }
+      }
+    },
+    "You're short on sleep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠不足"
+          }
+        }
+      }
+    },
+    "You slept later than usual": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "比平时睡得晚"
+          }
+        }
+      }
+    },
+    "You slept earlier than usual": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "比平时睡得早"
+          }
+        }
+      }
+    },
+    "Hard days, low recovery": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高负荷，恢复差"
+          }
+        }
+      }
+    },
+    "%@, your normal is %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@，你的常态是 %2$@。"
+          }
+        }
+      }
+    },
+    "%@, your normal is %@. %lld days in a row.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@，你的常态是 %2$@。已连续 %3$lld 天。"
+          }
+        }
+      }
+    },
+    "%lld ms, your normal is %lld ms.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld 毫秒，你的常态是 %2$lld 毫秒。"
+          }
+        }
+      }
+    },
+    "%lld ms, your normal is %lld ms. %lld nights in a row.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld 毫秒，你的常态是 %2$lld 毫秒。已连续 %3$lld 晚。"
+          }
+        }
+      }
+    },
+    "%@ less than you need over the last %lld nights.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近 %2$lld 晚比你的需求少睡了 %1$@。"
+          }
+        }
+      }
+    },
+    "The middle of your night moved by %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的睡眠中点偏移了 %@。"
+          }
+        }
+      }
+    },
+    "Recovery is %lld after %lld days of strain above your normal.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在连续 %2$lld 天负荷高于常态后，恢复为 %1$lld。"
+          }
+        }
+      }
+    },
+    "Lets %@ find this phone and sync on its own. Mi Fitness can't connect while it's on.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "让 %@ 可以寻找这台手机并自动同步。开启时小米运动健康无法连接。"
+          }
+        }
+      }
+    },
+    "The day, hour by hour": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按小时查看这一天"
+          }
+        }
+      }
+    },
+    "%lld ms": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 毫秒"
+          }
+        }
+      }
+    },
+    "HRV": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HRV"
+          }
+        }
+      }
+    },
+    "Clear the band after sync": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同步后清空手环记录"
+          }
+        }
+      }
+    },
+    "The band deletes records Freeband has stored. Mi Fitness won't get them.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手环会删除身体检测已保存的记录，小米运动健康将拿不到它们。"
+          }
+        }
+      }
+    },
+    "Active calories": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "活动热量"
+          }
+        }
+      }
+    },
+    "kcal": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "千卡"
+          }
+        }
+      }
+    },
+    "Probe the band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "探测手环"
+          }
+        }
+      }
+    },
+    "Moving": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "活动中"
+          }
+        }
+      }
+    },
+    "Share location with the band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "与手环共享位置"
+          }
+        }
+      }
+    },
+    "The band asks where this phone is at every sync. Freeband answers only while this is on.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每次同步时手环都会询问手机的位置，只有开启此项时身体检测才会回应。"
+          }
+        }
+      }
+    },
+    "Connection and data": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接与数据"
+          }
+        }
+      }
+    },
+    "Stays connected": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保持连接"
+          }
+        }
+      }
+    },
+    "Connection": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "连接"
+          }
+        }
+      }
+    },
+    "Records": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "记录"
+          }
+        }
+      }
+    },
+    "Phone": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手机"
+          }
+        }
+      }
+    },
+    "Show sleep on the band": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在手环上显示睡眠"
+          }
+        }
+      }
+    },
+    "After a night is synced, Freeband writes its summary to the band, so the band's own sleep screen fills in.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一晚同步后，身体检测会把睡眠摘要写入手环，让手环自己的睡眠页面有数据。"
+          }
+        }
+      }
+    },
+    "Ask the band how it pairs": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "询问手环的配对方式"
+          }
+        }
+      }
+    },
+    "Ask the band how it pairs?": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "询问手环的配对方式？"
+          }
+        }
+      }
+    },
+    "Ask": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "询问"
+          }
+        }
+      }
+    },
+    "Freeband sends the first step of pairing and stops. The answer shows in the log. On a band that is already paired this has not been tried: it should only be refused, but the band may show a pairing screen.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "身体检测发送配对的第一步后停止，结果显示在日志中。在已配对的手环上尚未测试：理应只会被拒绝，但手环可能显示配对界面。"
+          }
+        }
+      }
+    },
+    "Workouts": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运动记录"
+          }
+        }
+      }
+    },
+    "Pace and cadence": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "配速与步频"
+          }
+        }
+      }
+    },
+    "Training": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "训练"
+          }
+        }
+      }
+    },
+    "Outdoor run": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "户外跑"
+          }
+        }
+      }
+    },
+    "Trail run": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "越野跑"
+          }
+        }
+      }
+    },
+    "Treadmill": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跑步机"
+          }
+        }
+      }
+    },
+    "Walk": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "步行"
+          }
+        }
+      }
+    },
+    "Outdoor walk": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "户外步行"
+          }
+        }
+      }
+    },
+    "Indoor walk": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "室内步行"
+          }
+        }
+      }
+    },
+    "Hike": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "徒步"
+          }
+        }
+      }
+    },
+    "Trek": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "远足"
+          }
+        }
+      }
+    },
+    "Outdoor ride": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "户外骑行"
+          }
+        }
+      }
+    },
+    "Indoor ride": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "室内骑行"
+          }
+        }
+      }
+    },
+    "Free training": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自由训练"
+          }
+        }
+      }
+    },
+    "Indoor fitness": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "室内健身"
+          }
+        }
+      }
+    },
+    "HIIT": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HIIT"
+          }
+        }
+      }
+    },
+    "Rowing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "划船"
+          }
+        }
+      }
+    },
+    "Elliptical": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "椭圆机"
+          }
+        }
+      }
+    },
+    "Distance": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "距离"
+          }
+        }
+      }
+    },
+    "Total calories": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "总热量"
+          }
+        }
+      }
+    },
+    "Average pace": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均配速"
+          }
+        }
+      }
+    },
+    "Best pace": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最快配速"
+          }
+        }
+      }
+    },
+    "Average speed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均速度"
+          }
+        }
+      }
+    },
+    "Top speed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最高速度"
+          }
+        }
+      }
+    },
+    "Average cadence": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均步频"
+          }
+        }
+      }
+    },
+    "Highest cadence": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最高步频"
+          }
+        }
+      }
+    },
+    "Aerobic effect": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有氧效果"
+          }
+        }
+      }
+    },
+    "Anaerobic effect": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无氧效果"
+          }
+        }
+      }
+    },
+    "Training load": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "训练负荷"
+          }
+        }
+      }
+    },
+    "VO₂ max": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大摄氧量"
+          }
+        }
+      }
+    },
+    "Recovery time": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复时间"
+          }
+        }
+      }
+    },
+    "%@ /km": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ /公里"
+          }
+        }
+      }
+    },
+    "%lld spm": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 步/分"
+          }
+        }
+      }
+    },
+    "Experimental. After a night is synced, Freeband sends its summary to the band, as Mi Fitness does to fill the band's own sleep screen. Not tried on a band yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实验功能。一晚同步后，身体检测会像小米运动健康那样把睡眠摘要发送到手环。尚未在手环上测试。"
+          }
+        }
+      }
+    },
+    "Battery, about %@ left": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电量，约剩 %@"
+          }
+        }
+      }
+    },
+    "Add your birth year": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "填写出生年份"
+          }
+        }
+      }
+    },
+    "Strain is worked out from your maximum heart rate, which depends on your age. Until you add it, Freeband assumes one.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "负荷根据最大心率计算，而最大心率取决于年龄。填写前身体检测会使用假定值。"
+          }
+        }
+      }
+    },
+    "Units": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "单位"
+          }
+        }
+      }
+    },
+    "%@ /mi": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ /英里"
+          }
+        }
+      }
+    },
+    "units.system": {
+      "comment": "Units option",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跟随系统"
+          }
+        }
+      }
+    },
+    "units.metric": {
+      "comment": "Units option",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "公制"
+          }
+        }
+      }
+    },
+    "units.imperial": {
+      "comment": "Units option",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "英制"
+          }
+        }
+      }
+    },
+    "Last %lld days": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近 %lld 天"
+          }
+        }
+      }
+    },
+    "Daily averages, against the %lld days before": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每日平均，与之前 %lld 天比较"
+          }
+        }
+      }
+    },
+    "Nothing recorded in these days yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这些天还没有记录。"
+          }
+        }
+      }
+    },
+    "No change": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无变化"
+          }
+        }
+      }
+    },
+    "%lld of %lld days": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$lld/%2$lld 天"
+          }
+        }
+      }
+    },
+    "Sleep is running short": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠持续不足"
+          }
+        }
+      }
+    },
+    "More sleep than before": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡得比以前多"
+          }
+        }
+      }
+    },
+    "Less sleep than before": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡得比以前少"
+          }
+        }
+      }
+    },
+    "Resting heart rate is up": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "静息心率上升"
+          }
+        }
+      }
+    },
+    "Resting heart rate is down": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "静息心率下降"
+          }
+        }
+      }
+    },
+    "Heart rate variability is up": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率变异性上升"
+          }
+        }
+      }
+    },
+    "Heart rate variability is down": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率变异性下降"
+          }
+        }
+      }
+    },
+    "Recovery is up": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复上升"
+          }
+        }
+      }
+    },
+    "Recovery is down": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复下降"
+          }
+        }
+      }
+    },
+    "Days were harder": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日子更辛苦了"
+          }
+        }
+      }
+    },
+    "Days were easier": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日子更轻松了"
+          }
+        }
+      }
+    },
+    "Sleep times move around": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作息不规律"
+          }
+        }
+      }
+    },
+    "Sleep times are steady": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "作息稳定"
+          }
+        }
+      }
+    },
+    "%@ a day on average, against a need of %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均每天 %1$@，需求为 %2$@。"
+          }
+        }
+      }
+    },
+    "%@ a day on average, was %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均每天 %1$@，之前为 %2$@。"
+          }
+        }
+      }
+    },
+    "%@ on average, was %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均 %1$@，之前为 %2$@。"
+          }
+        }
+      }
+    },
+    "%@ ms on average, was %@ ms.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均 %1$@ 毫秒，之前为 %2$@ 毫秒。"
+          }
+        }
+      }
+    },
+    "Strain %@ on average, was %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均负荷 %1$@，之前为 %2$@。"
+          }
+        }
+      }
+    },
+    "Bed and wake times shift by about %@ min from night to night.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入睡和起床时间每晚相差约 %@ 分钟。"
+          }
+        }
+      }
+    },
+    "Bed and wake times stay within about %@ min.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入睡和起床时间保持在约 %@ 分钟内。"
+          }
+        }
+      }
+    },
+    "Strain and recovery by day": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每日负荷与恢复"
+          }
+        }
+      }
+    },
+    "Strain, left": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "负荷（左）"
+          }
+        }
+      }
+    },
+    "Recovery, right": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复（右）"
+          }
+        }
+      }
+    },
+    "No strain or recovery in these days yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这些天还没有负荷或恢复数据。"
+          }
+        }
+      }
+    },
+    "Hours slept each night, against the need": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每晚睡眠时长与需求"
+          }
+        }
+      }
+    },
+    "Nap": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小睡"
+          }
+        }
+      }
+    },
+    "No nights in these days yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这些天还没有睡眠记录。"
+          }
+        }
+      }
+    },
+    "Bed and wake time each night": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每晚入睡与起床时间"
+          }
+        }
+      }
+    },
+    "Usual bedtime": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平时入睡时间"
+          }
+        }
+      }
+    },
+    "Usual wake time": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平时起床时间"
+          }
+        }
+      }
+    },
+    "± %@ min": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "± %@ 分钟"
+          }
+        }
+      }
+    },
+    "Usual %@–%@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平时 %1$@–%2$@"
+          }
+        }
+      }
+    },
+    "No reading today": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今天没有读数"
+          }
+        }
+      }
+    },
+    "Learning your range: %lld of %lld days": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在学习你的范围：%1$lld/%2$lld 天"
+          }
+        }
+      }
+    },
+    "In your range": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在你的范围内"
+          }
+        }
+      }
+    },
+    "Above your range": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高于你的范围"
+          }
+        }
+      }
+    },
+    "Below your range": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低于你的范围"
+          }
+        }
+      }
+    },
+    "Minutes in each heart-rate zone by day": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每天各心率区间的分钟数"
+          }
+        }
+      }
+    },
+    "No time in heart-rate zones in these days yet.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这些天还没有进入心率区间。"
+          }
+        }
+      }
+    },
+    "of your need": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "的需求"
+          }
+        }
+      }
+    },
+    "Needed": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要"
+          }
+        }
+      }
+    },
+    "Slept": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠"
+          }
+        }
+      }
+    },
+    "Napped": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小睡"
+          }
+        }
+      }
+    },
+    "Last %lld nights": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近 %lld 晚"
+          }
+        }
+      }
+    },
+    "%@ short": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "少 %@"
+          }
+        }
+      }
+    },
+    "%@ over": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "多 %@"
+          }
+        }
+      }
+    },
+    "On target": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "达标"
+          }
+        }
+      }
+    },
+    "Heart rate variability, ms": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率变异性，毫秒"
+          }
+        }
+      }
+    },
+    "Heart rate variability through the night": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "整晚心率变异性"
+          }
+        }
+      }
+    },
+    "Each point is five minutes. The night's value is the middle one of the shaded second half, when the body is most settled.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每个点代表五分钟。这一晚的数值取阴影后半夜的中位数，此时身体最平静。"
+          }
+        }
+      }
+    },
+    "You met your sleep need": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "达到了睡眠需求"
+          }
+        }
+      }
+    },
+    "Under your sleep need": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低于睡眠需求"
+          }
+        }
+      }
+    },
+    "Plenty of deep and REM sleep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深睡和 REM 充足"
+          }
+        }
+      }
+    },
+    "Little deep and REM sleep": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深睡和 REM 偏少"
+          }
+        }
+      }
+    },
+    "A restless night": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不安稳的一夜"
+          }
+        }
+      }
+    },
+    "Heart rate stayed up": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "心率一直偏高"
+          }
+        }
+      }
+    },
+    "%@ with the day's naps, against a need of %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "含小睡共 %1$@，需求为 %2$@。"
+          }
+        }
+      }
+    },
+    "%@ against a need of %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@，需求为 %2$@。"
+          }
+        }
+      }
+    },
+    "%@ together, %@ of the night.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合计 %1$@，占整晚的 %2$@。"
+          }
+        }
+      }
+    },
+    "%@ awake in bed; %@ of the time in bed was sleep.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在床上清醒 %1$@；在床时间中 %2$@ 在睡觉。"
+          }
+        }
+      }
+    },
+    "Every metric": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部指标"
+          }
+        }
+      }
+    },
+    "Strain and recovery": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "负荷与恢复"
+          }
+        }
+      }
+    },
+    "Sleep against need": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠与需求"
+          }
+        }
+      }
+    },
+    "Need %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要 %@"
+          }
+        }
+      }
+    },
+    "Sleep timing": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "睡眠时间"
+          }
+        }
+      }
+    },
+    "Health monitor": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "健康监测"
+          }
+        }
+      }
+    },
+    "Minutes a day": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每天分钟数"
+          }
+        }
+      }
+    },
+    "It fell %@ from the evening before bed; a fall of 10%% or more is usual.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "比睡前傍晚下降了 %@；通常会下降 10%% 或更多。"
+          }
+        }
+      }
+    },
+    "It did not fall from the evening before bed; a fall of 10% or more is usual.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有比睡前傍晚下降；通常会下降 10% 或更多。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
