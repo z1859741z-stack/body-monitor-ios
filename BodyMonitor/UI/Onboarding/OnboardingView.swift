@@ -25,6 +25,10 @@ struct OnboardingView: View {
             .transition(.fbFade)
         }
         .animation(FBMotion.standard, value: step)
+        // A manifest.sqlite shared or opened into the app jumps straight to the key step.
+        .onReceive(PendingKeyImport.shared.$keys) { keys in
+            if !keys.isEmpty, step == 1 { step = 2 }
+        }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         .background { FBAmbientBackground() }
     }
@@ -124,6 +128,17 @@ struct KeyImportStep: View {
     @State private var scanning = false
     @State private var signingIn = false
     @State private var scanned: BandQR?
+    @State private var pickingFile = false
+    @State private var typingKey = false
+    @ObservedObject private var pending = PendingKeyImport.shared
+
+    /// File mode: anything that holds data, never folders, so manifest.sqlite can be tapped directly.
+    private static let fileTypes: [UTType] = {
+        var types: [UTType] = [.data, .database]
+        if let sqlite = UTType(filenameExtension: "sqlite") { types.append(sqlite) }
+        types.append(.item)
+        return types
+    }()
 
     var body: some View {
         ScrollView {
@@ -136,11 +151,21 @@ struct KeyImportStep: View {
                     .fixedSize(horizontal: false, vertical: true)
 
                 if found.isEmpty {
+                    SectionHeader(title: "方式一：选择文件夹（推荐）")
                     VStack(alignment: .leading, spacing: FBSpace.s) {
-                        instruction(1, String(localized: "Tap Choose folder."))
-                        instruction(2, String(localized: "Browse › On My iPhone › Mi Fitness."))
-                        instruction(3, String(localized: "Tap Open."))
+                        instruction(1, "点下方「选择文件夹」。")
+                        instruction(2, "浏览 › 我的 iPhone › 小米运动健康。")
+                        instruction(3, "点一下「小米运动健康」进入这个文件夹，然后点右上角的「打开」。")
                     }
+                    Footnote("选文件夹时，里面的文件显示成灰色、点不了，这是正常的：只要进到文件夹里点「打开」就行。")
+                    SectionHeader(title: "方式二：直接选文件")
+                    Text("点「选择文件」，进入 小米运动健康 › …› VirtualDevice_registerList，直接点 manifest.sqlite。")
+                        .textStyle(.body)
+                        .foregroundStyle(.textSecondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Button("选择文件（manifest.sqlite）") { pickingFile = true }
+                        .buttonStyle(.fbSecondary(fullWidth: true))
+                    Footnote("也可以在「文件」App 里长按 manifest.sqlite › 共享 › 身体检测。")
                 } else {
                     Text(BandKey.groupedByBand(found).count == 1 ? String(localized: "Found this band:")
                                                                  : String(localized: "Found these bands. Choose the ones to add:"))
@@ -173,8 +198,12 @@ struct KeyImportStep: View {
                 }
 
                 if !found.isEmpty {
-                    Button(String(localized: "Choose another folder")) { picking = true }
-                        .buttonStyle(.fbTertiary)
+                    HStack(spacing: FBSpace.s) {
+                        Button("再选一个文件夹") { picking = true }
+                            .buttonStyle(.fbTertiary)
+                        Button("再选一个文件") { pickingFile = true }
+                            .buttonStyle(.fbTertiary)
+                    }
                 }
 
                 // 身体检测: QR scan and Xiaomi account sign-in.
@@ -184,6 +213,12 @@ struct KeyImportStep: View {
                         ListRow(title: "扫描手环二维码",
                                 subtitle: scanned.map(scanSummary) ?? "识别手环（MAC/型号），自动选中对应的密钥",
                                 systemImage: "qrcode.viewfinder")
+                    }
+                    .buttonStyle(.fbRow)
+                    Button { typingKey = true } label: {
+                        ListRow(title: "手动输入密钥",
+                                subtitle: "粘贴 32 位十六进制的 auth key（可附 MAC）",
+                                systemImage: "key")
                     }
                     .buttonStyle(.fbRow)
                     Button { signingIn = true } label: {
@@ -197,7 +232,7 @@ struct KeyImportStep: View {
             .padding(.horizontal, FBSpace.gutter)
             .padding(.bottom, FBSpace.m)
         }
-        .fbPinnedPrimary(found.isEmpty ? String(localized: "Choose folder") : String(localized: "Continue"),
+        .fbPinnedPrimary(found.isEmpty ? "选择文件夹" : String(localized: "Continue"),
                          isEnabled: found.isEmpty || !chosen.isEmpty, background: .canvas) {
             if found.isEmpty {
                 picking = true
@@ -216,14 +251,46 @@ struct KeyImportStep: View {
                 merge(keys)
             }
         }
-        .fileImporter(isPresented: $picking, allowedContentTypes: [.folder, .item]) { result in
-            guard case .success(let url) = result else { return }
+        .sheet(isPresented: $typingKey) {
+            ManualKeySheet(prefillMAC: scanned?.mac) { key in
+                done(model.add(keys: [key]))
+            }
+        }
+        // Folder mode only: in this mode iOS greys out files, the user opens the folder and taps 打开.
+        .fileImporter(isPresented: $picking, allowedContentTypes: [.folder]) { result in
+            importPicked(result)
+        }
+        // A second importer on another view: SwiftUI keeps only one importer per view.
+        .background {
+            Color.clear
+                .fileImporter(isPresented: $pickingFile, allowedContentTypes: Self.fileTypes) { result in
+                    importPicked(result)
+                }
+        }
+        .onReceive(pending.$keys) { keys in
+            guard !keys.isEmpty else { return }
+            merge(keys)
+            error = nil
+            pending.keys = []
+        }
+        .onReceive(pending.$error) { message in
+            guard let message else { return }
+            error = message
+            pending.error = nil
+        }
+    }
+
+    private func importPicked(_ result: Result<URL, Error>) {
+        switch result {
+        case .success(let url):
             do {
                 merge(try KeyLoader.load(from: url))
                 error = nil
             } catch {
                 self.error = error.localizedDescription
             }
+        case .failure(let failure):
+            error = failure.localizedDescription
         }
     }
 

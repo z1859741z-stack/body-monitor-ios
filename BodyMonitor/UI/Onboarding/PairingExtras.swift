@@ -1,4 +1,3 @@
-import AVFoundation
 import SafariServices
 import SwiftUI
 import UIKit
@@ -58,110 +57,7 @@ struct BandQR: Equatable {
     }
 }
 
-// MARK: QR scanner
-
-struct QRScannerView: UIViewControllerRepresentable {
-    let onCode: (String) -> Void
-
-    func makeUIViewController(context: Context) -> ScannerController {
-        let c = ScannerController()
-        c.onCode = onCode
-        return c
-    }
-
-    func updateUIViewController(_ controller: ScannerController, context: Context) {}
-
-    final class ScannerController: UIViewController, AVCaptureMetadataOutputObjectsDelegate {
-        var onCode: ((String) -> Void)?
-        private let session = AVCaptureSession()
-        private var preview: AVCaptureVideoPreviewLayer?
-        private var delivered = false
-
-        override func viewDidLoad() {
-            super.viewDidLoad()
-            view.backgroundColor = .black
-            AVCaptureDevice.requestAccess(for: .video) { [weak self] ok in
-                DispatchQueue.main.async { ok ? self?.configure() : self?.showDenied() }
-            }
-        }
-
-        private func configure() {
-            guard let device = AVCaptureDevice.default(for: .video),
-                  let input = try? AVCaptureDeviceInput(device: device), session.canAddInput(input) else { return showDenied() }
-            session.addInput(input)
-            let output = AVCaptureMetadataOutput()
-            guard session.canAddOutput(output) else { return }
-            session.addOutput(output)
-            output.setMetadataObjectsDelegate(self, queue: .main)
-            output.metadataObjectTypes = [.qr]
-            let layer = AVCaptureVideoPreviewLayer(session: session)
-            layer.videoGravity = .resizeAspectFill
-            layer.frame = view.bounds
-            view.layer.addSublayer(layer)
-            preview = layer
-            DispatchQueue.global(qos: .userInitiated).async { [session] in session.startRunning() }
-        }
-
-        private func showDenied() {
-            let label = UILabel()
-            label.text = "无法使用相机。请在 设置 › 身体检测 中允许相机。"
-            label.textColor = .white
-            label.numberOfLines = 0
-            label.textAlignment = .center
-            label.frame = view.bounds.insetBy(dx: 24, dy: 0)
-            label.autoresizingMask = [.flexibleWidth, .flexibleHeight]
-            view.addSubview(label)
-        }
-
-        override func viewDidLayoutSubviews() {
-            super.viewDidLayoutSubviews()
-            preview?.frame = view.bounds
-        }
-
-        override func viewWillDisappear(_ animated: Bool) {
-            super.viewWillDisappear(animated)
-            let s = session
-            DispatchQueue.global(qos: .userInitiated).async { if s.isRunning { s.stopRunning() } }
-        }
-
-        func metadataOutput(_ output: AVCaptureMetadataOutput, didOutput objects: [AVMetadataObject], from connection: AVCaptureConnection) {
-            guard !delivered, let code = (objects.first as? AVMetadataMachineReadableCodeObject)?.stringValue else { return }
-            delivered = true
-            UINotificationFeedbackGenerator().notificationOccurred(.success)
-            onCode?(code)
-        }
-    }
-}
-
-struct QRScanSheet: View {
-    let onResult: (BandQR) -> Void
-    @Environment(\.dismiss) private var dismiss
-
-    var body: some View {
-        ZStack(alignment: .bottom) {
-            QRScannerView { code in
-                onResult(BandQR.parse(code))
-                dismiss()
-            }
-            .ignoresSafeArea()
-            RoundedRectangle(cornerRadius: 28, style: .continuous)
-                .strokeBorder(.white.opacity(0.9), lineWidth: 3)
-                .frame(width: 240, height: 240)
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
-                .allowsHitTesting(false)
-            VStack(spacing: FBSpace.s) {
-                Text("对准手环屏幕上的配对二维码")
-                    .textStyle(.body)
-                    .foregroundStyle(.white)
-                Button("取消") { dismiss() }
-                    .buttonStyle(.fbSecondary(fullWidth: true))
-            }
-            .padding(FBSpace.m)
-            .modifier(FBGlassCard())
-            .padding(FBSpace.gutter)
-        }
-    }
-}
+// QR scanner: see QRScanner.swift.
 
 // MARK: Xiaomi account (unofficial)
 

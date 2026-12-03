@@ -115,6 +115,10 @@ struct RootView: View {
             }
         }
         .onAppear(perform: applyDebugScreen)
+        // 身体检测: manifest.sqlite shared or opened into the app (Files › 共享 › 身体检测).
+        .onOpenURL { url in
+            if PendingKeyImport.shared.open(url), onboarded, !session.isDemo { router.addingBand = true }
+        }
     }
 
     /// Plan section 4: sync on open when the last sync is over 15 minutes old.

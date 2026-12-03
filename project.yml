@@ -46,6 +46,18 @@ targets:
         NSHealthUpdateUsageDescription: 把手环的心率、血氧、步数、距离、热量和睡眠写入 Apple 健康。
         NSLocationWhenInUseUsageDescription: 打开“与手环共享位置”后，手环请求时会把这台手机的位置发给手环，不会发往别处。
         ITSAppUsesNonExemptEncryption: false
+        LSSupportsOpeningDocumentsInPlace: true
+        UTImportedTypeDeclarations:
+          - UTTypeIdentifier: com.ethan.shentijiance.sqlite
+            UTTypeDescription: SQLite 数据库
+            UTTypeConformsTo: [public.database, public.data]
+            UTTypeTagSpecification:
+              public.filename-extension: [sqlite, sqlite3, db]
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: 小米运动健康密钥数据库
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [com.ethan.shentijiance.sqlite, public.database, public.data]
         LSApplicationCategoryType: public.app-category.healthcare-fitness
         UILaunchScreen: {}
         UIApplicationSceneManifest:
